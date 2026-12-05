@@ -138,16 +138,21 @@ function sceneAt(fi) {
 
 // ---------------- 字幕與字卡（獨立透明層）----------------
 const SUBS = [
-  { a: 3.18, b: 4.1, text: '今天很累喔？' },
-  { a: 5.45, b: 6.95, text: '我累死了。' },
+  { a: 3.18, b: 4.1, en: 'Long day?', text: '今天很累喔？' },
+  { a: 5.45, b: 6.95, en: 'I’m beat.', text: '我累死了。' },
 ];
 function subtitle(t) {
   let s = '';
   for (const sb of SUBS) {
     if (t < sb.a - 0.06 || t > sb.b + 0.1) continue;
     const o = clamp((t - (sb.a - 0.06)) / 0.08) * clamp((sb.b + 0.1 - t) / 0.1), pop = 1 + 0.04 * (1 - clamp((t - sb.a) / 0.15));
-    s += `<g opacity="${o.toFixed(3)}" transform="translate(540,1690) scale(${pop.toFixed(3)})" font-family="${FONT}" text-anchor="middle">
-      <text font-size="72" fill="#fffaf0" stroke="${INK}" stroke-width="11" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.text}</text></g>`;
+    s += `<g opacity="${o.toFixed(3)}" transform="translate(540,1690) scale(${pop.toFixed(3)})" font-family="${FONT}" text-anchor="middle">`;
+    if (sb.en) { // 雙語：英文在上、中文在下
+      s += `<text y="-44" font-size="68" fill="#fffaf0" stroke="${INK}" stroke-width="11" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.en}</text>`;
+      s += `<text y="44" font-size="54" fill="#fffaf0" stroke="${INK}" stroke-width="10" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.text}</text></g>`;
+      continue;
+    }
+    s += `<text font-size="72" fill="#fffaf0" stroke="${INK}" stroke-width="11" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.text}</text></g>`;
   }
   return s;
 }

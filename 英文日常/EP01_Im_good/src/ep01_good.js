@@ -202,8 +202,8 @@ function sceneAt(fi) {
 // ---------------- 字幕與字卡（獨立透明層）----------------
 const SUBS = [
   { a: 1.75, b: 2.95, who: 'n', text: '滑倒！' },            // 台語旁白（待錄，暫用字幕）
-  { a: 3.18, b: 4.05, who: 'c', text: '你還好嗎？' },
-  { a: 5.58, b: 6.95, who: 'c', text: '我沒事！' },
+  { a: 3.18, b: 4.05, who: 'c', en: 'Are you OK?', text: '你還好嗎？' },
+  { a: 5.58, b: 6.95, who: 'c', en: 'I’m good!', text: '我沒事！' },
 ];
 function subtitle(t) {
   let s = '';
@@ -211,6 +211,11 @@ function subtitle(t) {
     if (t < sb.a - 0.06 || t > sb.b + 0.1) continue;
     const o = clamp((t - (sb.a - 0.06)) / 0.08) * clamp((sb.b + 0.1 - t) / 0.1), pop = 1 + 0.04 * (1 - clamp((t - sb.a) / 0.15));
     s += `<g opacity="${o.toFixed(3)}" transform="translate(540,1690) scale(${pop.toFixed(3)})" font-family="${FONT}" text-anchor="middle">`;
+    if (sb.en) { // 雙語：英文在上、中文在下
+      s += `<text y="-44" font-size="68" fill="#fffaf0" stroke="${INK}" stroke-width="11" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.en}</text>`;
+      s += `<text y="44" font-size="54" fill="#fffaf0" stroke="${INK}" stroke-width="10" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.text}</text></g>`;
+      continue;
+    }
     if (sb.who === 'c') s += `<text font-size="72" fill="#fffaf0" stroke="${INK}" stroke-width="11" stroke-linejoin="round" paint-order="stroke" font-weight="bold">${sb.text}</text>`;
     else s += `<text font-size="66" fill="${INK}" font-weight="bold">${sb.text}</text><rect x="-60" y="26" width="120" height="8" rx="4" fill="${C.scarf}"/>`;
     s += '</g>';
