@@ -198,16 +198,11 @@ const MYBAD = (size, y) => `<text y="${y}" font-size="${size}" font-weight="bold
 const WORDCARD = { x: 560, y: 380, tilt: -2 };   // D 鏡字卡：小幕右上方，右緣不超過 870
 function overlays(t) {
   let s = '';
-  // D：三步單字卡（同一張卡，原位置換內容）：① 英文＋真人發音 → ② 諧音聯想 → ③ 中文意思
+  // D：單字卡（同一張卡，原位置換內容）：英文＋真人發音 → 中文意思；諧音放在下方諧音條
   if (t >= 7 && t < 11) {
     let inner, h;
-    if (t < 7.9) {
+    if (t < 9.0) {
       inner = `${MYBAD(104, 36)}`; h = 240;
-    } else if (t < 9.0) {
-      const k = fadeIn(t, 7.9, 0.18), w = fadeIn(t, 8.2);
-      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${MYBAD(64, -70)}<text y="44" font-size="104" font-weight="bold" fill="${INK}">賣爸的</text></g>` +
-        (w > 0 ? `<text y="${110 + (1 - w) * 10}" font-size="42" fill="#5a4a3e" opacity="${w.toFixed(2)}">賣了爸爸的東西＝我的錯</text>` : '');
-      h = 290;
     } else {
       const k = fadeIn(t, 9.0, 0.18);
       const note = fadeIn(t, 9.6);
@@ -227,6 +222,14 @@ function overlays(t) {
   }
   // 06：揭曉，英文與中文同時出現，留到結束
   if (t >= 13) s += card(t, 13, DUR + 1, `${MYBAD(104, -4)}<text y="84" font-size="58" fill="${INK}">我的錯。</text>`, { w: 620, h: 300, ...WORDCARD });
+  // 諧音條：7 秒出現、留到結束；11–13 秒提問時藏英文，只留諧音和聯想
+  if (t >= 7) {
+    const k = fadeIn(t, 7.0, 0.25), quiz = t >= 11 && t < 13;
+    s += `<g opacity="${k.toFixed(2)}" font-family="${FONT}" text-anchor="middle" transform="translate(540,${(1450 + (1 - k) * 16).toFixed(1)})">
+      <rect x="-360" y="-62" width="720" height="140" rx="36" fill="#fbf3e2" opacity=".93" stroke="${INK}" stroke-width="5"/>
+      <text y="-2" font-size="50" font-weight="bold" fill="${INK}">${quiz ? '' : 'My bad <tspan fill="#8a7a6c" font-weight="normal">≈</tspan> '}<tspan fill="#b07800">賣爸的</tspan></text>
+      <text y="52" font-size="38" fill="#5a4a3e">賣了爸爸的東西＝我的錯</text></g>`;
+  }
   return s;
 }
 function overlaySVG(fi) {
@@ -239,7 +242,7 @@ function events() {
   const ev = [['step', 0.12], ['step', 0.57], ['flail', 0.78], ['clink', HIT], ['mugthunk', DOWN], ['splat', DOWN + 0.02], ['spillpour', 1.25]];
   for (let i = 0; i < 6; i++) ev.push(['drip', 1.6 + i * 0.22 + 0.2]);
   ev.push(['rustle', 4.08, 0.4], ['sweat', 4.25],
-    ['cardpop', 7.0], ['cardpop', 7.9], ['subpop', 8.2], ['cardpop', 9.0], ['subpop', 9.6],
+    ['cardpop', 7.0], ['subpop', 7.15], ['cardpop', 9.0], ['subpop', 9.6],
     ['rustle', 11.03, 0.4], ['cardpop', 11.0], ['tick', 11.0], ['tick', 11.5], ['tick', 12.0], ['tick', 12.5],
     ['reveal', 13.0]);
   return { dur: DUR, events: ev, vo: VO, cuts: CUTS.map(f => f / FPS) };
