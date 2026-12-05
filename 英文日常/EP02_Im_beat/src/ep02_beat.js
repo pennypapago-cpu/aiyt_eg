@@ -170,19 +170,24 @@ const BEAT = (size, y) => `<text y="${y}" font-size="${size}" font-weight="bold"
 const WORDCARD = { x: 430, y: 380, tilt: -2 };   // D 鏡字卡：小幕上方偏左，避開右側按鈕
 function overlays(t) {
   let s = '';
-  // D：beat → （口語）累壞的＋本意 → I’m beat.＝我累死了。（同一張卡，原位置換內容）
+  // D：三步單字卡（同一張卡，原位置換內容）：① 英文＋真人發音 → ② 諧音聯想 → ③ 中文意思
   if (t >= 7 && t < 11) {
-    let inner;
-    if (t < 9.0) {
-      const sub = fadeIn(t, 7.3), why = fadeIn(t, 7.75);
-      inner = `<text y="${sub > 0 ? -40 : 38}" font-size="124" font-weight="bold" fill="${INK}">beat</text>` +
-        (sub > 0 ? `<text y="${46 + (1 - sub) * 14}" font-size="54" fill="${INK}" opacity="${sub.toFixed(2)}">（口語）累壞的</text>` : '') +
-        (why > 0 ? `<text y="${110 + (1 - why) * 10}" font-size="40" fill="#5a4a3e" opacity="${why.toFixed(2)}">本意是「打敗」，被打敗＝累垮</text>` : '');
+    let inner, h;
+    if (t < 7.9) {
+      inner = `${BEAT(104, 36)}`; h = 240;
+    } else if (t < 9.0) {
+      const k = fadeIn(t, 7.9, 0.18), w = fadeIn(t, 8.2);
+      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${BEAT(64, -70)}<text y="44" font-size="92" font-weight="bold" fill="${INK}">俺被逼特累</text></g>` +
+        (w > 0 ? `<text y="${110 + (1 - w) * 10}" font-size="42" fill="#5a4a3e" opacity="${w.toFixed(2)}">被逼到累垮了</text>` : '');
+      h = 290;
     } else {
       const k = fadeIn(t, 9.0, 0.18);
-      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${BEAT(104, -4)}<text y="84" font-size="58" fill="${INK}">＝ 我累死了。</text></g>`;
+      const note = fadeIn(t, 9.6);
+      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${BEAT(100, -40)}<text y="46" font-size="58" fill="${INK}">＝ 我累死了。</text></g>` +
+        (note > 0 ? `<text y="${112 + (1 - note) * 10}" font-size="38" fill="#5a4a3e" opacity="${note.toFixed(2)}">本意是「打敗」，被打敗＝累垮</text>` : '');
+      h = 320;
     }
-    s += card(t, 7, 11, inner, { w: 620, h: 300, ...WORDCARD, outAt: 0.12 });
+    s += card(t, 7, 11, inner, { w: 620, h, ...WORDCARD, outAt: 0.12 });
   }
   // 05：重播提問＋兩秒倒數條（不放英文、不放答案）
   if (t >= 11 && t < 13) {
@@ -207,7 +212,7 @@ function events() {
   for (const s of [0.22, 0.8, 1.38, 1.96]) ev.push(['scuff', s]);
   ev.push(['rustle', 1.85, 0.3], ['bagthud', 2.15], ['bagbounce', 2.3], ['doorclose', 2.72], ['latch2', 2.76],
     ['scuff', 3.5], ['scuff', 3.85], ['hopair', 4.12], ['poof', LAND], ['settle', 4.65], ['sigh', 4.85],
-    ['cardpop', 7.0], ['subpop', 7.3], ['subpop', 7.75], ['cardpop', 9.0],
+    ['cardpop', 7.0], ['cardpop', 7.9], ['subpop', 8.2], ['cardpop', 9.0], ['subpop', 9.6],
     ['hopair', 11.12], ['poof', 11.5], ['cardpop', 11.0], ['tick', 11.0], ['tick', 11.5], ['tick', 12.0], ['tick', 12.5],
     ['reveal', 13.0], ['snore', 14.3]);
   return { dur: DUR, events: ev, vo: VO, cuts: CUTS.map(f => f / FPS) };

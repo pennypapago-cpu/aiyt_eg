@@ -198,19 +198,24 @@ const MYBAD = (size, y) => `<text y="${y}" font-size="${size}" font-weight="bold
 const WORDCARD = { x: 560, y: 380, tilt: -2 };   // D 鏡字卡：小幕右上方，右緣不超過 870
 function overlays(t) {
   let s = '';
-  // D：bad → 壞的、不好的 → My bad.＝我的錯。＋補充（同一張卡，原位置換內容）
+  // D：三步單字卡（同一張卡，原位置換內容）：① 英文＋真人發音 → ② 諧音聯想 → ③ 中文意思
   if (t >= 7 && t < 11) {
-    let inner;
-    if (t < 9.0) {
-      const sub = fadeIn(t, 7.3);
-      inner = `<text y="${sub > 0 ? -12 : 38}" font-size="130" font-weight="bold" fill="${INK}">bad</text>` +
-        (sub > 0 ? `<text y="${86 + (1 - sub) * 14}" font-size="54" fill="${INK}" opacity="${sub.toFixed(2)}">壞的、不好的</text>` : '');
+    let inner, h;
+    if (t < 7.9) {
+      inner = `${MYBAD(104, 36)}`; h = 240;
+    } else if (t < 9.0) {
+      const k = fadeIn(t, 7.9, 0.18), w = fadeIn(t, 8.2);
+      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${MYBAD(64, -70)}<text y="44" font-size="104" font-weight="bold" fill="${INK}">賣爸的</text></g>` +
+        (w > 0 ? `<text y="${110 + (1 - w) * 10}" font-size="42" fill="#5a4a3e" opacity="${w.toFixed(2)}">賣了爸爸的東西＝我的錯</text>` : '');
+      h = 290;
     } else {
-      const k = fadeIn(t, 9.0, 0.18), note = fadeIn(t, 9.6);
-      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${MYBAD(104, -30)}<text y="54" font-size="58" fill="${INK}">＝ 我的錯。</text></g>` +
-        (note > 0 ? `<text y="${118 + (1 - note) * 10}" font-size="40" fill="#5a4a3e" opacity="${note.toFixed(2)}">輕鬆的道歉，用在小失誤</text>` : '');
+      const k = fadeIn(t, 9.0, 0.18);
+      const note = fadeIn(t, 9.6);
+      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${MYBAD(100, -40)}<text y="46" font-size="58" fill="${INK}">＝ 我的錯。</text></g>` +
+        (note > 0 ? `<text y="${112 + (1 - note) * 10}" font-size="38" fill="#5a4a3e" opacity="${note.toFixed(2)}">輕鬆的道歉，用在小失誤</text>` : '');
+      h = 320;
     }
-    s += card(t, 7, 11, inner, { w: 620, h: 310, ...WORDCARD, outAt: 0.12 });
+    s += card(t, 7, 11, inner, { w: 620, h, ...WORDCARD, outAt: 0.12 });
   }
   // 05：重播提問＋兩秒倒數條（不放英文、不放答案）
   if (t >= 11 && t < 13) {
@@ -234,7 +239,7 @@ function events() {
   const ev = [['step', 0.12], ['step', 0.57], ['flail', 0.78], ['clink', HIT], ['mugthunk', DOWN], ['splat', DOWN + 0.02], ['spillpour', 1.25]];
   for (let i = 0; i < 6; i++) ev.push(['drip', 1.6 + i * 0.22 + 0.2]);
   ev.push(['rustle', 4.08, 0.4], ['sweat', 4.25],
-    ['cardpop', 7.0], ['subpop', 7.3], ['cardpop', 9.0], ['subpop', 9.6],
+    ['cardpop', 7.0], ['cardpop', 7.9], ['subpop', 8.2], ['cardpop', 9.0], ['subpop', 9.6],
     ['rustle', 11.03, 0.4], ['cardpop', 11.0], ['tick', 11.0], ['tick', 11.5], ['tick', 12.0], ['tick', 12.5],
     ['reveal', 13.0]);
   return { dur: DUR, events: ev, vo: VO, cuts: CUTS.map(f => f / FPS) };

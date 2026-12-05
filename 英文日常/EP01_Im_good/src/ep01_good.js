@@ -30,7 +30,7 @@ const CAM = {
 };
 
 // ---------------- 配音時間表 ----------------
-const VO = { cf1: 3.2, c01: 5.62, n01: 7.42, r01: 8.72, c02: 13.4 };   // r01＝c01 重播
+const VO = { cf1: 3.2, c01: 5.62, n01: 7.42, r01: 9.15, c02: 13.4 };   // r01＝c01 重播
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, f)));
 const ENV = Object.assign({}, read('vo_mu_env.json'), read('vo_friend_env.json'));
 const mouthFrom = (key, t) => { const e = ENV[key]; if (!e) return 0; const i = Math.floor((t - VO[key]) * FPS); return i >= 0 && i < e.length ? e[i] : 0; };
@@ -54,7 +54,7 @@ function muWorld(t) {   // 0–11 秒的原始時間軸（11 秒之後由 muDisp
   const sway = Math.sin(t * 2 * Math.PI * 2.6) * 7 * walk, bob = -Math.abs(Math.sin(t * 2 * Math.PI * 2.6)) * 8 * walk;
   const rot = track(t, [[0.25, 0], [0.85, -12, 'in'], [1.2, -24, 'lin'], [1.45, -32, 'in'], [1.55, -7, 'out'], [1.75, -1, 'io'], [2.0, 0, 'io'],
     [4.75, 0], [4.92, -3, 'io'], [5.3, -3], [5.5, 0, 'io'],
-    [8.55, 0], [8.68, 2.5, 'out'], [8.95, 0, 'io']]);
+    [8.98, 0], [9.11, 2.5, 'out'], [9.38, 0, 'io']]);
   const sink = track(t, [[4.05, 0], [4.22, 0.7, 'io']]);
   const sq = track(t, [[1.45, 0], [1.5, 0.17, 'out'], [1.62, -0.05, 'io'], [1.75, 0.02, 'io'], [1.9, 0, 'io'],
     [4.05, 0], [4.25, 0.07, 'io'], [4.42, 0.12, 'io'], [4.56, -0.08, 'out'], [4.75, 0, 'io'],
@@ -236,18 +236,22 @@ const GOOD = (size, y) => `<text y="${y}" font-size="${size}" font-weight="bold"
 const WORDCARD = { x: 400, y: 400, tilt: -2 };   // D 鏡字卡：小幕頭部左上方，避開右側按鈕
 function overlays(t) {
   let s = '';
-  // D：good → 好的／不錯的 → I’m good! ＝ 我沒事！（同一張卡，原位置換內容）
+  // D：三步單字卡（同一張卡，原位置換內容）：① 英文＋真人發音 → ② 諧音聯想 → ③ 中文意思
   if (t >= 7 && t < 11) {
-    let inner;
-    if (t < 8.55) {
-      const sub = fadeIn(t, 7.3);
-      inner = `<text y="${sub > 0 ? -12 : 38}" font-size="130" font-weight="bold" fill="${INK}">good</text>` +
-        (sub > 0 ? `<text y="${82 + (1 - sub) * 14}" font-size="54" fill="${INK}" opacity="${sub.toFixed(2)}">好的／不錯的</text>` : '');
+    let inner, h;
+    if (t < 7.9) {
+      inner = `${GOOD(104, 36)}`; h = 240;
+    } else if (t < 9.0) {
+      const k = fadeIn(t, 7.9, 0.18), w = fadeIn(t, 8.2);
+      inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${GOOD(64, -70)}<text y="44" font-size="104" font-weight="bold" fill="${INK}">俺顧的</text></g>` +
+        (w > 0 ? `<text y="${110 + (1 - w) * 10}" font-size="42" fill="#5a4a3e" opacity="${w.toFixed(2)}">自己顧得來＝沒事</text>` : '');
+      h = 290;
     } else {
-      const k = fadeIn(t, 8.55, 0.18);
+      const k = fadeIn(t, 9.0, 0.18);
       inner = `<g opacity="${k.toFixed(2)}" transform="scale(${(0.9 + 0.1 * E.back(k)).toFixed(3)})">${GOOD(104, 4)}<text y="88" font-size="58" fill="${INK}">＝ 我沒事！</text></g>`;
+      h = 270;
     }
-    s += card(t, 7, 11, inner, { w: 560, h: 270, ...WORDCARD, outAt: 0.12 });
+    s += card(t, 7, 11, inner, { w: 620, h, ...WORDCARD, outAt: 0.12 });
   }
   // 05：重播提問＋兩秒倒數條（不放英文、不放答案）
   if (t >= 11 && t < 13) {
@@ -271,7 +275,7 @@ function events() {
   const ev = [['step', 0.02], ['splash', 0.25], ['slide', 0.27, 1.47], ['flail', 0.88], ['thud', 1.45], ['splat', 1.47], ['rustle', 1.72, 0.35],
     ['fstep', 2.36], ['fstep', 2.58], ['fstep', 2.8],
     ['rustle', 4.06, 0.25], ['rustle', 4.42, 0.3], ['rustle', 4.84, 0.4],
-    ['cardpop', 7.0], ['subpop', 7.3], ['cardpop', 8.55],
+    ['cardpop', 7.0], ['cardpop', 7.9], ['subpop', 8.2], ['cardpop', 9.0],
     ['rustle', 11.02, 0.25], ['rustle', 11.4, 0.3], ['cardpop', 11.0], ['tick', 11.0], ['tick', 11.5], ['tick', 12.0], ['tick', 12.5],
     ['reveal', 13.0]];
   return { dur: DUR, events: ev, vo: VO, cuts: CUTS.map(f => f / FPS) };

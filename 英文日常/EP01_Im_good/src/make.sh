@@ -8,7 +8,7 @@ B=../_build; OUT=..; mkdir -p "$B" "$OUT/切片" "$OUT/分層"
 echo "== 1/6 配音（小幕＝Brian，朋友＝Ava）"
 python3 build_vo.py --lines lines_mu.json --voice en-US-BrianNeural --out vo --len vo_mu_len.json --env vo_mu_env.json
 python3 build_vo.py --lines lines_friend.json --voice en-US-AvaNeural --out vo --len vo_friend_len.json --env vo_friend_env.json
-cp vo/c01.wav vo/r01.wav   # 8.72 秒重播同一句 I'm good!
+cp vo/c01.wav vo/r01.wav   # 9.15 秒重播同一句 I'm good!
 echo "== 2/6 畫面層（無字）與字幕字卡層（透明）"
 rm -rf "$B/clean" "$B/overlay"
 node ep01_good.js clean "$B/clean"
