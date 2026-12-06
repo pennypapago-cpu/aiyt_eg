@@ -1,0 +1,5 @@
+{
+ "c01": {"text": "So cute!", "rate": "-6%", "pitch": "+4Hz"},
+ "c02": {"text": "So cute!", "rate": "-4%", "pitch": "+0Hz"},
+ "n01": {"text": "So cute.", "rate": "-22%", "pitch": "+0Hz"}
+}
