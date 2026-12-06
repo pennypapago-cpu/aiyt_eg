@@ -1,0 +1,5 @@
+{
+ "c01": {"text": "Count me in!", "rate": "-2%", "pitch": "+2Hz"},
+ "c02": {"text": "Count me in!", "rate": "-2%", "pitch": "+0Hz"},
+ "n01": {"text": "Count me in.", "rate": "-22%", "pitch": "+0Hz"}
+}
