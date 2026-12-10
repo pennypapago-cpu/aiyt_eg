@@ -1,0 +1,5 @@
+{
+ "c01": {"text": "Give me a break!", "rate": "+0%", "pitch": "+3Hz"},
+ "n01": {"text": "Give me a break.", "rate": "-22%", "pitch": "+0Hz"},
+ "c02": {"text": "Yum!", "rate": "+0%", "pitch": "+4Hz"}
+}
