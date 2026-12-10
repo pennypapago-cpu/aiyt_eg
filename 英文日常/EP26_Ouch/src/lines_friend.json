@@ -1,0 +1,4 @@
+{
+ "cf1": {"text": "Careful!", "rate": "+0%", "pitch": "+0Hz"},
+ "cf2": {"text": "Ouch!", "rate": "+4%", "pitch": "+4Hz"}
+}
