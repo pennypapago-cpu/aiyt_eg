@@ -1,0 +1,6 @@
+{
+ "c01": {"text": "My friend? So slow...", "rate": "-4%", "pitch": "+0Hz"},
+ "c02": {"text": "Speak of the devil!", "rate": "+0%", "pitch": "+3Hz"},
+ "n01": {"text": "Speak of the devil.", "rate": "-22%", "pitch": "+0Hz"},
+ "c03": {"text": "Speak of the devil...", "rate": "-6%", "pitch": "-2Hz"}
+}
