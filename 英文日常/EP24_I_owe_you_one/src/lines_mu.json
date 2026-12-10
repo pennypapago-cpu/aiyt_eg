@@ -1,0 +1,5 @@
+{
+ "c01": {"text": "Thanks!", "rate": "+0%", "pitch": "+3Hz"},
+ "c03": {"text": "I owe you one.", "rate": "-2%", "pitch": "+2Hz"},
+ "n01": {"text": "I owe you one.", "rate": "-22%", "pitch": "+0Hz"}
+}
