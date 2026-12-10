@@ -1,0 +1,5 @@
+{
+ "cf1": {"text": "Hang in there!", "rate": "+0%", "pitch": "+2Hz"},
+ "n01": {"text": "Hang in there.", "rate": "-22%", "pitch": "+0Hz"},
+ "cf2": {"text": "Hang in there!", "rate": "+6%", "pitch": "+4Hz"}
+}
