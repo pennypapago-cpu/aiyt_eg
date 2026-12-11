@@ -1,0 +1,4 @@
+{
+ "c01": {"text": "I'm on my way!", "rate": "+0%", "pitch": "+3Hz"},
+ "n01": {"text": "I'm on my way.", "rate": "-22%", "pitch": "+0Hz"}
+}
