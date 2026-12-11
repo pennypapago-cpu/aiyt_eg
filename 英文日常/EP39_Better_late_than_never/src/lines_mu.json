@@ -1,0 +1,5 @@
+{
+ "c01": {"text": "Better late than never!", "rate": "+0%", "pitch": "+3Hz"},
+ "n01": {"text": "Better late than never.", "rate": "-22%", "pitch": "+0Hz"},
+ "c02": {"text": "Three, two, one, Happy New Year!", "rate": "+28%", "pitch": "+3Hz"}
+}
