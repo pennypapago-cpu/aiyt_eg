@@ -1,0 +1,102 @@
+{
+ "x00_0_0": {
+  "text": "Oops! I spilled my coffee.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x00_2_0": {
+  "text": "Oops, sorry! I didn't see you there.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x01_0_0": {
+  "text": "Thanks for the ride!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x01_1_1": {
+  "text": "Don't mention it.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x01_2_0": {
+  "text": "Don't mention it. That's what friends are for.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_0_0": {
+  "text": "I can't go out tonight. I'm broke.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_2_0": {
+  "text": "Can you lend me some money? I'm totally broke.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x03_0_0": {
+  "text": "Thanks for covering for me. I owe you one.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x03_2_0": {
+  "text": "Lunch is on me next time. I owe you one.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x04_0_0": {
+  "text": "Speak of the devil! We were just talking about you.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x04_2_0": {
+  "text": "Speak of the devil. She's calling me right now.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x05_0_0": {
+  "text": "Ouch! I hit my toe.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x05_2_0": {
+  "text": "Ouch. That's harsh.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x06_0_0": {
+  "text": "I'm a bit under the weather today.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x06_2_0": {
+  "text": "You look under the weather. Are you OK?",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x07_1_0": {
+  "text": "I know it's tough. Hang in there.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x08_1_0": {
+  "text": "You just got better, so take it easy.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x09_0_0": {
+  "text": "Give me a break! I've been working all day.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x09_2_0": {
+  "text": "Oh, give me a break. That's not true.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "intro": {
+  "text": "Ten everyday English phrases. Let's go!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ }
+}

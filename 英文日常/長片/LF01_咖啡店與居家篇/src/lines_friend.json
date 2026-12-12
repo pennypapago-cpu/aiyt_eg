@@ -1,0 +1,67 @@
+{
+ "x00_1_0": {
+  "text": "Oops, wrong button.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_0_1": {
+  "text": "Don't mention it.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_1_0": {
+  "text": "Thank you so much for your help!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x02_1_0": {
+  "text": "Payday is on Friday. I'm broke until then.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_1_0": {
+  "text": "You saved me! I owe you one.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x04_1_0": {
+  "text": "Speak of the devil. Here comes Tom.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_1_0": {
+  "text": "Ouch, that's hot!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x06_1_0": {
+  "text": "Sorry, I can't come. I'm under the weather.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_0_0": {
+  "text": "Hang in there! The exam is almost over.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_2_0": {
+  "text": "Hang in there. The weekend is coming!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_0_0": {
+  "text": "Take it easy. It's not a big deal.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_2_0": {
+  "text": "See you tomorrow. Take it easy!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x09_1_0": {
+  "text": "Another meeting? Give me a break!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+}
