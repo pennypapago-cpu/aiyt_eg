@@ -1,0 +1,112 @@
+{
+ "x00_1_0": {
+  "text": "Stop poking me. Cut it out!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x01_0_0": {
+  "text": "I have some big news.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x01_1_0": {
+  "text": "Tell me about your trip. I'm all ears.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_0_1": {
+  "text": "Piece of cake!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_1_0": {
+  "text": "Fixing this is a piece of cake.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x03_0_1": {
+  "text": "Oh, never mind.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x03_1_0": {
+  "text": "Never mind. I found my keys.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x03_2_1": {
+  "text": "Never mind. Come in.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x04_0_1": {
+  "text": "It's up to you.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x04_1_0": {
+  "text": "You can stay or go. It's up to you.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x05_0_1": {
+  "text": "You bet!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x05_1_0": {
+  "text": "Can you help me move?",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x05_2_1": {
+  "text": "You bet.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x06_0_0": {
+  "text": "Hey, Amy! Long time no see!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x06_2_0": {
+  "text": "Long time no see. You look great!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x07_0_1": {
+  "text": "I'm on my way!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x07_1_0": {
+  "text": "I'm on my way. See you in ten minutes.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x08_0_0": {
+  "text": "Sorry I'm late!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x08_2_0": {
+  "text": "Happy birthday! I know it's late, but better late than never.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x09_0_0": {
+  "text": "It's late. Let's call it a day.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x09_2_0": {
+  "text": "I'm tired. I'm going to call it a day.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "intro": {
+  "text": "Ten more everyday English phrases. Let's go!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ }
+}

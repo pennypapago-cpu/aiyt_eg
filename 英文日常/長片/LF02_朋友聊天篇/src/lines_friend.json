@@ -1,0 +1,97 @@
+{
+ "x00_0_0": {
+  "text": "Cut it out! I'm trying to sleep.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x00_2_0": {
+  "text": "You two, cut it out right now!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_0_1": {
+  "text": "Really? I'm all ears.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_2_0": {
+  "text": "If you have a better idea, I'm all ears.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x02_0_0": {
+  "text": "How was the test?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x02_2_0": {
+  "text": "Don't worry. It's a piece of cake.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_0_0": {
+  "text": "What did you say?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_2_0": {
+  "text": "Sorry I'm late!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x04_0_0": {
+  "text": "Pizza or noodles?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x04_2_0": {
+  "text": "The choice is up to you.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_0_0": {
+  "text": "Are you coming tonight?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_1_1": {
+  "text": "You bet.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_2_0": {
+  "text": "Thanks for the help!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x06_1_0": {
+  "text": "Long time no see! How have you been?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_0_0": {
+  "text": "Where are you?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_2_0": {
+  "text": "Don't worry, I'm on my way home.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_0_1": {
+  "text": "Better late than never.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_1_0": {
+  "text": "I finally started learning English. Better late than never!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x09_1_0": {
+  "text": "We did a lot today. Let's call it a day.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+}
