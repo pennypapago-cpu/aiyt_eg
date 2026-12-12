@@ -1,0 +1,97 @@
+{
+ "x00_0_0": {
+  "text": "Are you ready? Let's go!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x00_2_0": {
+  "text": "Let's go get some coffee.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x01_1_0": {
+  "text": "Your hat is so cute.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_0_0": {
+  "text": "Gotcha! I knew you were hiding there.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_1_1": {
+  "text": "Gotcha.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x02_2_0": {
+  "text": "Ha, gotcha! It was just a joke.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x03_1_0": {
+  "text": "OK, I give up. What's the answer?",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x04_0_0": {
+  "text": "See you tomorrow!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x04_2_0": {
+  "text": "See you next week!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x05_1_0": {
+  "text": "Hold on a second. Let me check.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x06_0_0": {
+  "text": "Watch out! There's a car!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x06_2_0": {
+  "text": "Watch out for the ice!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x07_0_1": {
+  "text": "Bless you!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x07_1_0": {
+  "text": "Bless you!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x08_0_0": {
+  "text": "Close the window! I'm freezing!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x08_2_0": {
+  "text": "It's freezing outside today.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x09_0_0": {
+  "text": "Cheers! Happy New Year!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "x09_2_0": {
+  "text": "Here's your coffee.",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ },
+ "intro": {
+  "text": "Ten short and useful English phrases. Let's go!",
+  "rate": "+0%",
+  "pitch": "+3Hz"
+ }
+}

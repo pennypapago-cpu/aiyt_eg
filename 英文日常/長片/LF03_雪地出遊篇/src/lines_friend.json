@@ -1,0 +1,82 @@
+{
+ "x00_1_0": {
+  "text": "It's getting late. Let's go home.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_0_0": {
+  "text": "Look at that puppy! So cute!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_2_0": {
+  "text": "Aww, the baby is so cute!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x02_1_0": {
+  "text": "Meet me at six, OK?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_0_0": {
+  "text": "This puzzle is too hard. I give up!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_2_0": {
+  "text": "Don't give up! You can do it.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x04_1_0": {
+  "text": "Bye! See you later.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_0_0": {
+  "text": "Hold on! I'm almost ready.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_2_0": {
+  "text": "Can you hold on, please? I'll get him.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x06_1_0": {
+  "text": "Watch out, the floor is wet.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_0_0": {
+  "text": "Achoo!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_1_1": {
+  "text": "Thank you.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_2_0": {
+  "text": "Bless you! Do you have a cold?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_1_0": {
+  "text": "I'm freezing. Can I borrow your jacket?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x09_1_0": {
+  "text": "Cheers to our new friends!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x09_2_1": {
+  "text": "Cheers!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+}
