@@ -1,0 +1,112 @@
+{
+ "x00_0_0": {
+  "text": "Are you OK?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x00_1_0": {
+  "text": "More coffee?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x00_2_1": {
+  "text": "I'm good! And you?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_1_0": {
+  "text": "I'm beat. I'm going to bed.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x01_2_1": {
+  "text": "No, I'm beat.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x02_0_0": {
+  "text": "That's my seat.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x02_2_0": {
+  "text": "Oops, my bad. Wrong number.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_0_1": {
+  "text": "No worries!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x03_1_0": {
+  "text": "Thanks for your help!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x04_0_0": {
+  "text": "When's dinner? I'm starving!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x04_2_0": {
+  "text": "Let's eat. I'm starving!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_0_1": {
+  "text": "No thanks, I'm stuffed!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x05_2_0": {
+  "text": "That was great, but I'm stuffed.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x06_0_0": {
+  "text": "I'll have a latte.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x06_1_1": {
+  "text": "Same here.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x06_2_0": {
+  "text": "I love this song!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_1_0": {
+  "text": "Lunch is on me today.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x07_2_1": {
+  "text": "Don't worry, it's on me.",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_0_0": {
+  "text": "I won the contest!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x08_2_0": {
+  "text": "Can I have your cake?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x09_0_0": {
+  "text": "We're going hiking. Want to come?",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "x09_2_0": {
+  "text": "Sounds fun. Count me in!",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+}
